@@ -1,0 +1,30 @@
+# Research data and generated artifacts (local only)
+/raw_data/
+/data/
+/models/
+/results/
+*.OUT
+*.out
+*.npz
+*.pkl
+*.joblib
+*.pth
+*.pt
+*.csv
+*.zip
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
